@@ -1,6 +1,6 @@
 FLAGRUNNER   /   Sound sources
 
-Every sound was replaced for the Unreal version. Nothing from the "LowPass Sounds" folder or from
+Every sound was replaced for the Unreal version. Nothing from the original sounds folder or from
 the original game is used here.
 
 Weapons, blasts, vehicles, footsteps, impacts, voices, waves and distant battle, weather and grenades

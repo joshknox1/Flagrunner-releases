@@ -146,7 +146,7 @@ Its olive paint is red here.
 Flagrunner lettering
 Barlow Condensed   Copyright 2017 The Barlow Project Authors
 SIL Open Font License 1.1   https://github.com/jpt/barlow
-The licence is in Content/LowPassData/BarlowCondensed-OFL.txt
+The licence is in Content/FlagrunnerData/BarlowCondensed-OFL.txt
 
 The flags' cloth and the paint and rust on their poles: "Rough Linen" and "Rusty Metal 02" from Poly Haven (CC0)
   https://polyhaven.com/a/rough_linen
