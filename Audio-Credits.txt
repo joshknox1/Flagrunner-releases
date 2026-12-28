@@ -1,0 +1,198 @@
+FLAGRUNNER   /   Sound sources
+
+Every sound was replaced for the Unreal version. Nothing from the "LowPass Sounds" folder or from
+the original game is used here.
+
+Weapons, blasts, vehicles, footsteps, impacts, voices, waves and distant battle, weather and grenades
+Edited excerpts of film school recordings: cut, layered, filtered and levelled by Tools/make_sounds.py.
+Some have made-up parts under them (a low thump, a click, noise).
+USC Red Library, Gold Tape and SSE Library sound effects, Internet Archive
+CC0 1.0   https://creativecommons.org/publicdomain/zero/1.0/
+
+Announcers
+Computer voices, made with the Kokoro-82M voice model (am_fenrir for Copper, bf_emma for Teal)
+Apache 2.0   https://huggingface.co/hexgrad/Kokoro-82M
+
+The recordings used
+
+https://archive.org/details/GOLD_TAPE_04_Aircraft-WWII_Fighters
+    G04-03_P-51 Mustang By Fast
+    G04-12-Fighter Engine Pop and Dive
+    G04-21_P-51 Mustang Past Fast
+    G04-26-WWII Fighter Starts, Taxis, Stops
+    G04-29-WWII Fighter By with Whoosh
+
+https://archive.org/details/Red_Library_Aircraft_Misc
+    R03-04-Airplane Engine Steady
+
+https://archive.org/details/GOLD_TAPE_07_Aircraft-4_Engine_Props
+    G07-18_B-17 4 Engine Prop Steady Engine Noise
+
+https://archive.org/details/GOLD_TAPE_05_06_Aircraft-2_Engine_Props
+    G06-17_2 Engine Prop Revs Engines
+
+https://archive.org/details/GOLD_TAPE_15_Tanks_Bulldozers
+    G15-08-Jeep Start Up and Back Out
+    G15-10-Jeep Rumbling Idle
+    G15-22-M-4 Tank
+    G15-24-M-4 Squeaky Pass By
+    G15-26-Tanks Close Up
+
+https://archive.org/details/GOLD_TAPE_39_Miscellaneous
+    G39-19-Parachute Swish Snap
+
+https://archive.org/details/GOLD_TAPE_46_Thunderstorm_Rain
+    G46-10-Thunderclap and Roll
+    G46-11-Rolling Thunder
+
+https://archive.org/details/Red_Library_Fights
+    R15-14-Soft Punches
+    R15-18-Shot or Hit with Debris
+    R15-20-Padded Hits
+    R15-27-Men Grunting
+    R16-09-Men Grunting and Shrieking
+
+https://archive.org/details/Red_Library_Footsteps_1
+    R10-07-Variety of Light and Heavy Steps
+    R10-09-Heavy Boots on Wooden Floor
+    R10-17-Running On Gravel
+    R10-18-Steady Jog on Dirt
+
+https://archive.org/details/Red_Library_Footsteps_2
+    R10-35-Footsteps in Deep Snow
+
+https://archive.org/details/Red_Library_Guns_Artillery
+    R12-37-75mm Gun Firing
+
+https://archive.org/details/Red_Library_Guns_Misc
+    R12-24-Rifle Cocking, Close
+    R12-26-Guns Cocking
+    R28-36-Handling and Rattling Rifle
+
+https://archive.org/details/Red_Library_Impacts
+    R28-56-Sand Bags Dropped onto Wood Floor
+
+https://archive.org/details/Red_Library_Metal
+    R16-31-Metal Clank and Ring
+    R16-35-Metal Thump
+    R27-37-Metal Clanks and Hits
+
+https://archive.org/details/Red_Library_Motorcycles
+    R03-16-Mount Motorbike, Start, Rev Engine
+    R16-51-Large Motorcycle Running
+
+https://archive.org/details/Red_Library_Nature_Rain
+    R30-25a-Steady Heavy Rain
+    R30-28-Classic Thunder Clap
+
+https://archive.org/details/Red_Library_Voices_Men_1
+    R21-09-Man Screams
+    R21-11-Man Screams
+
+https://archive.org/details/Red_Library_Voices_Men_2
+    R19-16-Male Grunts
+    R26-08-Man Grunts and Strains
+    R28-48-Scream Sweeteners
+
+https://archive.org/details/Red_Library_Weapons_Misc
+    R12-27-Falling Bombs Whistle
+
+https://archive.org/details/SSE_Library_AIRCRAFT
+    AEROProp_Small fighter prop motor sputters; dive_CS_USC
+    AERORckt_Small rocket launch_CS_USC
+
+https://archive.org/details/SSE_Library_AMBIENCE
+    AMBWar_Battle background_CS_USC
+
+https://archive.org/details/SSE_Library_BULLETS
+    BLLTImpt_Bullets hitting water_CS_USC
+    BLLTRico_Rifle ricochets_CS_USC
+    BLLTShel_Ejecting shells from 357 magnum pistol_CS_USC
+    BLLTShel_Loading cartridges into a rifle_CS_USC
+
+https://archive.org/details/SSE_Library_COMMUNICATIONS
+    COMStatic_Shortwave radio with electrical noises &_CS_USC
+
+https://archive.org/details/SSE_Library_DESIGNED
+    DSGNRmbl_Background ominous rumble; loopable_CS_USC
+
+https://archive.org/details/SSE_Library_DESTRUCTION
+    DESTRCrsh_Big auto car crash with glass_CS_USC
+    DESTRCrsh_Big heavy car crash_CS_USC
+    DESTRCrsh_Car hits three news stands; good crunch_CS_USC
+    DESTRCrsh_Car hits two phone booths; metal & glass_CS_USC
+    DESTRCrsh_Huge skid and good crash bits_CS_USC
+    DESTRCrsh_Various side swipes and metallic crashes;_CS_USC
+
+https://archive.org/details/SSE_Library_DIRT_SAND
+    DIRTMisc_Digging with shovel; poking ground_CS_USC
+    DIRTMvmt_Falling rock & dirt debris_CS_USC
+
+https://archive.org/details/SSE_Library_DOORS
+    DOORMetl_Elevator doors or large metal cabinet; latches_CS_USC
+
+https://archive.org/details/SSE_Library_EXPLOSIONS
+    EXPLReal_Dynamite explosion_CS_USC
+    EXPLReal_Explosion with falling debris_CS_USC
+    EXPLReal_Explosion; bomb or shell_CHS_USC
+    EXPLReal_Explosion; good_CS_USC
+    EXPLReal_Grenade explodes_CHS_USC
+    EXPLReal_Land explosion_CS_USC
+    EXPLReal_Large explosion with debris_CS_USC
+    EXPLReal_Napalm bomb explosion_CS_USC
+    EXPLReal_Single explosion; medium; with reverb_CS_USC
+    EXPLReal_Single heavy explosions 1_CS_USC
+    EXPLReal_Single heavy explosions 2_CS_USC
+    EXPLReal_Violent explosion and debris; 2 takes_CHS_USC
+
+https://archive.org/details/SSE_Library_FIGHT
+    FGHTBf_Body falls on dirt; grunts_CS_USC
+
+https://archive.org/details/SSE_Library_FIRE
+    FIREBurn_Heavy fire crackle_CS_USC
+
+https://archive.org/details/SSE_Library_GUNS
+    GUNArtl_Bazooka shooting_CS_USC
+    GUNArtl_squad firing 37mm anti tank guns_CS_USC
+    GUNCano_Cannon shot_CS_USC
+    GUNMech_Cocking a rifle; indoors_CS_USC
+    GUNMech_Cocking bolt action rifle; indoors_CS_USC
+    GUNMech_Loading a clip into a rifle_CS_USC
+    GUNMech_Loading shotgun; indoors_CS_USC
+    GUNMech_Slide breech pistol; indoors_CS_USC
+    GUNPis_Exterior pistol shots_CS_USC
+    GUNRif_30 30 rifle shots_CS_USC
+    GUNRif_Japanese rifle shot; birds_CS_USC
+    GUNRif_Mountain rifle with reverb_CS_USC
+    GUNRif_Optical rifle shot with long reverb_CS_USC
+    GUNRif_Rifle shots with reverb_CS_USC
+    GUNRif_Very sharp small rifle fire_CS_USC
+    GUNShotg_Shotgun_CS_USC
+
+https://archive.org/details/SSE_Library_HUMAN
+    HMNHart_Human heartbeat_CS_USC
+
+https://archive.org/details/SSE_Library_MECHANICAL
+    MECHClik_Metal clicks; several takes_CS_USC
+    MECHLock_Lock opens; could be door; gun or other small_CS_USC
+
+https://archive.org/details/SSE_Library_METAL
+    METLCrsh_Large hard metal crash; optical_CS_USC
+
+https://archive.org/details/SSE_Library_SNOW
+    SNOWImpt_Body falls in hard snow_CS_USC
+
+https://archive.org/details/SSE_Library_SWOOSHES
+    SWSH_Processed swishes_CS_USC
+
+https://archive.org/details/SSE_Library_VEHICLES
+    VEHMoto_Motorcycle start and ride away; comes back;_CS_USC
+    VEHMil_Army tank starts drives_CS_USC
+    VEHMil_Military Tank or bulldozer; short_CS_USC
+    VEHSkid_Car skid on dirt; no engine_CS_USC
+
+https://archive.org/details/SSE_Library_WATER
+    WATRStm_Steam or air hissing_CS_USC
+    WATRSplsh_Swimming in pool_CS_USC
+    WATRSurf_Surf; medium distance; loopable_CS_USC
+

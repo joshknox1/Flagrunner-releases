@@ -1,0 +1,158 @@
+Flagrunner landscape assets
+
+All original scans are from Poly Haven.
+CC0 1.0   https://polyhaven.com/license
+
+The terrain shaders combine 1K diffuse and OpenGL normal maps at several
+scales. The sky and its clouds are drawn by the game itself.
+Water uses the terrain height grid and procedural wave normals.
+
+Sandy Gravel  /  Charlotte Baglioni
+https://polyhaven.com/a/sandy_gravel
+
+Dry Ground Rocks  /  Rob Tuytel
+https://polyhaven.com/a/dry_ground_rocks
+
+Rock Face 03  /  Dario Barresi, Rico Cilliers
+https://polyhaven.com/a/rock_face_03
+
+Grass Ground  /  Charlotte Baglioni
+https://polyhaven.com/a/grass_ground
+
+Rocky Terrain 02  /  Amal Kumar
+https://polyhaven.com/a/rocky_terrain_02
+
+Snow 02 and Snow Field Aerial  /  Rob Tuytel
+https://polyhaven.com/a/snow_02
+https://polyhaven.com/a/snow_field_aerial
+
+Flagrunner hardware materials
+Poly Haven CC0 scans   https://polyhaven.com/license
+Diffuse and normal textures are scaled and tinted in the hardware shader.
+
+Blue Metal Plate  /  Rob Tuytel
+https://polyhaven.com/a/blue_metal_plate
+
+Green Metal Rust  /  Rob Tuytel
+https://polyhaven.com/a/green_metal_rust
+
+Metal Plate 02  /  Rob Tuytel
+https://polyhaven.com/a/metal_plate_02
+
+Dark Wood  /  Dario Barresi, Dimitrios Savva, Rico Cilliers
+https://polyhaven.com/a/dark_wood
+
+Brown Leather  /  Rob Tuytel
+https://polyhaven.com/a/brown_leather
+
+
+Flagrunner soldiers
+Microsoft Rocketbox Avatar Library   (c) 2020 Microsoft, MIT License
+https://github.com/microsoft/Microsoft-Rocketbox
+Military_Male_01, 03, 04 and Military_Female_01, with idle, walk and run
+motion capture. Uniforms are re-dyed per team in the shader and real-world
+flags, names and unit patches are painted out.
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Flagrunner vehicles
+Creative Commons Attribution 4.0  https://creativecommons.org/licenses/by/4.0/
+"Willys Jeep US Army" by SpatialNeglect (Mateusz Wolinski), without the machine gun in its file
+  https://sketchfab.com/3d-models/willys-jeep-us-army-80c3dd34239a402f83e09cd93fe0c6a7
+"Kv-1" by Artem Goyko
+  https://sketchfab.com/3d-models/f23cf9b8822a4ad48f068a2c51c44848
+"Rusty Motorbike" by cansuaydin
+  https://sketchfab.com/3d-models/rusty-motorbike-2633c99a142a4f7eafbdfaa2328d9041
+"Sidecar_motorcycle_Dnepr" by zhenkoest, the sidecar only
+  https://sketchfab.com/3d-models/sidecar-motorcycle-dnepr-e432ce10cdc948bc9398cc40e0bd3880
+"M2 .50cal machinegun (CC0)" by britdawgmasterfunk (called CC0 by its maker, listed as Attribution by Sketchfab)
+  https://sketchfab.com/3d-models/cbd897c1e1554fae9a5302a79ed59640
+Obtained through the Objaverse dataset (Allen Institute for AI, ODC-BY).
+Changes: cut into moving parts, simplified, rescaled, textures packed and
+resprayed in team colours, national insignia and nose art removed.
+CC0 public domain
+"P-51D Mustang" by Aviation Gazetteer (mgg8), made in Blender with AI assistance
+  https://sketchfab.com/3d-models/71c8215f3295450992867ce3df5ea008
+  https://airmuseums.co.uk/hangar/north-american-p-51-mustang
+
+Flagrunner buildings, trees and weapons
+Creative Commons Attribution 4.0  https://creativecommons.org/licenses/by/4.0/
+"Beech tree", "Elm tree", "Oak tree", "Fir tree", "Spruce", "Pine Tree" and
+"Date Palm" by evolveduk
+  https://sketchfab.com/3d-models/0983d8933531491f9be71c669e8a907b
+  https://sketchfab.com/3d-models/f36443d3e59946bfa38b3f5cb90ea5fa
+  https://sketchfab.com/3d-models/6468dd4d3eb240ef902b9057d9913606
+  https://sketchfab.com/3d-models/3f39aa5485e94477a36b435f7a1a8b54
+  https://sketchfab.com/3d-models/a50a5df3164246a5af97992cec33a143
+  https://sketchfab.com/3d-models/d45218a3fab349e5b1de040f29e7b6f9
+  https://sketchfab.com/3d-models/11acf710e6c149daa8d6fb8cdc5d087f
+"Thompson submachine gun." by Pavlo_Holubov
+  https://sketchfab.com/3d-models/b43073761c44464eb90f9b981f7284fe
+"Bazooka M1A1" by Marcin Kotula (asu87)
+  https://sketchfab.com/3d-models/bcbf8c0cf48743e19d2ed6608b4a0a25
+"Dynamite bundle" by DJMaesen (bumstrum), its paper made red
+  https://sketchfab.com/3d-models/6d333be39e454b458d48ad86f8a78df4
+"Detonator for dynamite" by ezraszigetti
+  https://sketchfab.com/3d-models/de912ede7af34713b508b21f1eb2fb6b
+"Satchel" by BillieBones
+  https://sketchfab.com/3d-models/8c03afd455304b8bae71c44b7005e694
+"Sandbag" by challe3d
+  https://sketchfab.com/3d-models/169d7e568e594e0780f5742c48a9e3b0
+"Uh1" by manilov.ap
+  https://sketchfab.com/3d-models/3131460d00184d90855e4988c7d54101
+"Messerschmitt Bf 110" by helijah
+  https://sketchfab.com/3d-models/5d18e7184c4549acae1cbaff224d6158
+"Kar98k" by ARIA
+  https://sketchfab.com/3d-models/c383b7ac23854314989773776e6c76ff
+Obtained through the Objaverse dataset (Allen Institute for AI, ODC-BY).
+Changes: simplified, rescaled, textures packed and recoloured, distant pictures
+rendered from the trees, lettering and badges painted out.
+CC0 public domain, Poly Haven  https://polyhaven.com
+plastered_wall_04, castle_wall_slates, concrete_wall_008, corrugated_iron_02,
+clay_roof_tiles_02, brown_planks_03, weathered_brown_planks, asphalt_02,
+red_brick_plaster_patch_02, rusty_painted_metal, rock_07, bark_willow_02
+
+Pistol and knife
+CC0 public domain, Poly Haven  https://polyhaven.com/license
+Service Pistol  /  Mateusz Sadek   https://polyhaven.com/a/service_pistol
+Fish Knife  /  Mateusz Sadek   https://polyhaven.com/a/fish_knife
+The knife's blade is longer and broader here.
+
+Toolbox that mends vehicles
+CC0 public domain, Poly Haven  https://polyhaven.com/license
+Metal Toolbox  /  Mateusz Sadek   https://polyhaven.com/a/metal_toolbox
+Its olive paint is red here.
+
+Flagrunner lettering
+Barlow Condensed   Copyright 2017 The Barlow Project Authors
+SIL Open Font License 1.1   https://github.com/jpt/barlow
+The licence is in Content/LowPassData/BarlowCondensed-OFL.txt
+
+The flags' cloth and the paint and rust on their poles: "Rough Linen" and "Rusty Metal 02" from Poly Haven (CC0)
+  https://polyhaven.com/a/rough_linen
+  https://polyhaven.com/a/rusty_metal_02
+
+Engine
+Flagrunner uses Unreal(R) Engine. Unreal(R) is a trademark or registered trademark of Epic Games, Inc.
+in the United States of America and elsewhere.
+Unreal(R) Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
