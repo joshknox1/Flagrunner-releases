@@ -1,0 +1,22 @@
+# Makes the complete downloads for new players whenever a release comes out.
+name: Downloads
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          tag=$(gh release view --json tagName -q .tagName)
+          gh release download "$tag" -p '*.note' -D notes
+          python3 make_downloads.py notes
+          gh release upload "$tag" made/* --clobber
